@@ -1,0 +1,132 @@
+1. Create two variables a = 20, b = 5 and print their sum using a third variable.
+
+a = 20
+b = 5
+print(a+b)
+
+2. Assign values to three variables in one line and print them in reverse order.
+
+a, b, c = 5
+print(c,b,a)
+
+3. Create a variable x = 10, then update its value by adding 5 and print it.
+
+x = 10
+print(x)
+x = 5
+print(x)
+
+4. Create two variables and swap their values without using a third variable.
+
+a = 5
+b = 10
+print(a)
+print(b)
+a, b = b, a 
+print(a)
+print(b)
+
+5. Create variables length and width, calculate area and store it in another variable.
+
+length = 25
+width = 45
+
+area = length * width
+print(area)
+
+
+6. Assign same value to multiple variables and change value of one, then print all.
+
+a, b, c = 5
+print(a)
+print(b)
+print(c)
+b = 3 
+print(b)
+
+7. Create variable name = "Python" and print each character using indexing.
+
+name = "Python"
+
+for i in range(0, len(name)):
+	print(name[i])
+	
+8. Create variable num = 50, then divide it by 2 and store result in same variable.
+
+num = 50
+print(num)
+num = num/2
+print(num)
+
+9. Create two variables with same value and check if their id() is same.
+
+a = 5
+b = 5
+
+a_id = id(a)
+b_id = id(b)
+
+print(a_id)
+print(b_id)
+
+if a_id==b_id:
+	print("id is same")
+else:
+	print("id is not same")
+	
+10. Create variable x = 100, assign it to y, then change x and print both.
+
+x = 100
+y = x
+x = 120
+
+print(x, y)
+
+11. Create variables a, b and perform addition, subtraction, multiplication using separate variables.
+
+a = 10
+b = 20
+
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+
+12. Create a global variable and print it inside and outside a function.
+
+global_var = "Hello i am global variable"
+
+def fun():
+	print(global_var, "But Inside the function")
+	
+	
+print(global_var, "But Outside the function")
+
+fun()
+
+13. Create a function, declare a variable inside it, and try accessing it outside.
+
+def fun():
+	local_var = "Hello i am local variable"
+	
+print(local_var)
+
+14. Use global keyword inside function and modify global variable.
+
+global_var = "Hello i am global variable"
+
+def fun():
+	global global_var
+	global_var = "i am global but changes localy"
+	print(global_var)
+	
+fun()
+
+15. Create a variable, delete it using del, then reassign a new value and print it.
+
+Vari = 5
+print(vari)
+del vari
+print(vari)
+vari = 10
+print(vari)
