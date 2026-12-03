@@ -1,0 +1,131 @@
+1. Create two variables (int and float), print them and print their type
+
+a = 10
+b = 10.5
+
+print(a)
+print(b)
+print(type(a))
+print(type(b))
+
+2. Create a complex number and print its real and imaginary parts.
+
+comp = 1.5 + 6j
+print(type(comp))
+print(comp)
+print(comp.real)
+print(comp.imag)
+
+3. Create a multiline string using triple quotes and print it.
+
+strin = """Hello 
+what is your name?"""
+
+print(strin)
+
+4. Create two strings using single and double quotes and print them together.
+
+str1 = 'Hello'
+str2 = "What's your name?"
+
+print(str1+str2)
+
+5. Create a list with mixed data types and print it.
+
+li = [1, 1.2, "A", [1,2], 1+1.2j ]
+print(li)
+
+6. Create a list and print the first and last element.
+
+li = [1,2,3,4,5,6]
+print(li[0])
+print(li[-1])
+
+7. Create a tuple and print its type.
+
+tu = (1,2,3,4,5)
+print(type(tu))
+
+8. Create a tuple with duplicate values and print it.
+
+tu = (1,1,1,2,3,4,5)
+print(tu)
+
+9. Create a set with duplicate values and print it.
+
+se = {1,2,3,4,5,6,6,6,7,8}
+print(se)
+
+10. Create a set with different data types and print it.
+
+se = {1,2,3,4,5,6.3,"A",5+1j,7,8}
+print(se)
+
+11. Create a frozenset and print it.
+
+se = {1,2,3,4,5,6,6,6,7,8}
+new_set = frozenset(se)
+print(new_set)
+print(type(new_set))
+
+12. Create a frozenset and try to understand its output order.
+
+se = {1,2,3,4,5,6,6,6,7,8}
+new_set = frozenset(se)
+print(new_set)
+print(type(new_set))
+
+O/P
+frozenset({1, 2, 3, 4, 5, 6, 7, 8})
+<class 'frozenset'>
+
+13. Create a dictionary with at least 4 key-value pairs and print keys and values.
+
+dic = {
+"Name" : "Rohit",
+"Age" : 45,
+"Salary" : 10000,
+"Designation" : "Manager"
+}
+
+print(dic)
+print(dic.keys())
+print(dic.values())
+
+14. Create a dictionary with a list as value and print that list.
+
+dic = {
+"Employee" : ["Rohit","Rahul","Ajay"] 
+}
+print(dic.values())
+
+15. Create int and float variables, add them and print result type.
+
+a = 10
+b = 2.5
+c = a+b
+
+print(type(c))
+
+16. Convert int to float and float to int.
+
+a = 10
+b = 2.5
+
+c = float(a)
+d = int(b)
+
+print(c)
+print(b)
+
+17. Import keyword module and print all keywords.
+
+from keyword import *
+
+print(kwlist)
+
+18. Print total number of keywords using len().
+
+from keyword import *
+
+print(len(kwlist))
